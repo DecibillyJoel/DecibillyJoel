@@ -18,6 +18,8 @@ Extras for [Pi](https://github.com/earendil-works/pi), the minimalist extensible
 | [superpowers](https://github.com/DecibillyJoel/superpowers) | Agentic skills framework and development methodology. Fork of `obra/superpowers` that corrects false harness and cost claims in the skills: an omitted subagent model inherits the calling session's model rather than the priciest tier, and any model name needs your approval before the agent dispatches it. |
 | [pi-nanogpt](https://github.com/DecibillyJoel/pi-nanogpt) | NanoGPT provider for Pi: catalog-backed models, routing suffixes, service tiers, a stop guard, and an image guard. |
 | [pi-reasoning-replay-fix](https://github.com/DecibillyJoel/pi-reasoning-replay-fix) | Heals replayed reasoning-model tool-call turns, so a resumed session stops returning `400 missing_tool_call_reasoning`. |
+| [pi-elevated-pkexec](https://github.com/DecibillyJoel/pi-elevated-pkexec) | Runs one bash script as root through `pkexec`, after an in-terminal approval window shows the reason and the syntax-highlighted script. You can accept, edit the script, ask for a change, or deny. It refuses to run in a session with no window. |
+| [pi-ste](https://github.com/DecibillyJoel/pi-ste) | ASD-STE100 Simplified Technical English for Pi: the `asd-ste100` skill plus a `ste_lint` tool that checks nine rules and reports each violation with a line and column. |
 
 #### Obsidian plugins / plugin mods
 
@@ -54,6 +56,13 @@ Extras for [Pi](https://github.com/earendil-works/pi), the minimalist extensible
 | Repo | What it does |
 | --- | --- |
 | [deadbeef-lyricbar](https://github.com/DecibillyJoel/deadbeef-lyricbar) | Synced, scrolling lyrics for the DeaDBeeF player. Fork of `AsVHEn/deadbeef-lyricbar` that fixes various crashes and stalls. |
+
+#### Linux desktop tools
+
+| Repo | What it does |
+| --- | --- |
+| [cachyos-tweaks-and-tools](https://github.com/DecibillyJoel/cachyos-tweaks-and-tools) | Small Linux tools for a CachyOS and KDE Plasma desktop: a runtime power lock, a gamescope launcher, camera preset fixes, and a mute key listener. |
+| [camera-broker](https://github.com/DecibillyJoel/camera-broker) | Shares one AVerMedia C200 camera between several Linux applications at once. |
 
 ---
 
