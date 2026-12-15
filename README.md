@@ -7,6 +7,42 @@ their experience and focus on fun gameplay choices and mastering mechanics.
 
 ---
 
+#### Personal projects (games and websites)
+
+| Repo | What it does |
+| --- | --- |
+| [portfolio](https://github.com/DecibillyJoel/portfolio) | My portfolio site. Astro, static, on Cloudflare Workers: [joeofsometrades.com](https://joeofsometrades.com) |
+| [Smiles-Sadistic-Adventure](https://github.com/DecibillyJoel/Smiles-Sadistic-Adventure) | An endless semi-random bullet hell, created in Defold. |
+
+#### Linux desktop tools
+
+| Repo | What it does |
+| --- | --- |
+| [cachyos-tweaks-and-tools](https://github.com/DecibillyJoel/cachyos-tweaks-and-tools) | Small Linux tools for a CachyOS and KDE Plasma desktop: a runtime power lock, a gamescope launcher, camera preset fixes, and a mute key listener. |
+| [camera-broker](https://github.com/DecibillyJoel/camera-broker) | Shares one AVerMedia C200 camera between several Linux applications at once. |
+
+#### Lethal Company mods
+
+| Repo | What it does |
+| --- | --- |
+| [LCUtils](https://github.com/DecibillyJoel/LCUtils) | Shared utilities for Lethal Company mods. |
+| [ILUtils](https://github.com/DecibillyJoel/ILUtils) | Shared utilities for the Lethal Company mod set. |
+| [LC_GiftBox_Config](https://github.com/DecibillyJoel/LC_GiftBox_Config) | Configures the item inside a gift box. |
+| [LCM-Template-TSPublishing](https://github.com/DecibillyJoel/LCM-Template-TSPublishing) | BepInEx plugin template with Thunderstore publishing built in. |
+
+#### Everhood mods
+
+| Repo | What it does |
+| --- | --- |
+| [Joeverhood](https://github.com/DecibillyJoel/Joeverhood) | Improved game mechanics relating to timing precision of the battle chart and skill-based control over the player character. |
+| [EverhoodCB_BattleBrowser](https://github.com/DecibillyJoel/EverhoodCB_BattleBrowser) | Better file browsing for the Everhood Custom Battles client. A fork of `V8-Ninja/EverhoodCB_BattleBrowser` which fixes a severe performance issue affecting gameplay scenes. |
+
+#### Desktop application tools / plugins
+
+| Repo | What it does |
+| --- | --- |
+| [deadbeef-lyricbar](https://github.com/DecibillyJoel/deadbeef-lyricbar) | Synced, scrolling lyrics for the DeaDBeeF player. Fork of `AsVHEn/deadbeef-lyricbar` that fixes various crashes and stalls. |
+
 #### Pi tools / extensions + tool / extension mods
 
 Extras for [Pi](https://github.com/earendil-works/pi), the minimalist extensible coding agent harness.
@@ -27,42 +63,6 @@ Extras for [Pi](https://github.com/earendil-works/pi), the minimalist extensible
 | --- | --- |
 | [obsidian-onedrive](https://github.com/DecibillyJoel/obsidian-onedrive) | Syncs a vault with OneDrive, for consumer and work/school accounts. Fork of `JeffSteinbok/obsidian-onedrive` that gives additional power-user controls, such as syncing contents in the .obsidian hidden folder (including plugin binaries and data, including the plugin's own files). |
 | [obsidian-openagent](https://github.com/DecibillyJoel/obsidian-openagent) | Pure-JS AI agent plugin with tool use, vault awareness, and mobile support. Fork of `nikitaclicks/obsidian-openagent` which adds mobile UI improvements and additional tools related to image generation, image editing, and web-powered research. |
-
-#### Lethal Company mods
-
-| Repo | What it does |
-| --- | --- |
-| [LCUtils](https://github.com/DecibillyJoel/LCUtils) | Shared utilities for Lethal Company mods. |
-| [ILUtils](https://github.com/DecibillyJoel/ILUtils) | Shared utilities for the Lethal Company mod set. |
-| [LC_GiftBox_Config](https://github.com/DecibillyJoel/LC_GiftBox_Config) | Configures the item inside a gift box. |
-| [LCM-Template-TSPublishing](https://github.com/DecibillyJoel/LCM-Template-TSPublishing) | BepInEx plugin template with Thunderstore publishing built in. |
-
-#### Everhood mods
-
-| Repo | What it does |
-| --- | --- |
-| [Joeverhood](https://github.com/DecibillyJoel/Joeverhood) | Improved game mechanics relating to timing precision of the battle chart and skill-based control over the player character. |
-| [EverhoodCB_BattleBrowser](https://github.com/DecibillyJoel/EverhoodCB_BattleBrowser) | Better file browsing for the Everhood Custom Battles client. A fork of `V8-Ninja/EverhoodCB_BattleBrowser` which fixes a severe performance issue affecting gameplay scenes. |
-
-#### Personal projects (games and websites)
-
-| Repo | What it does |
-| --- | --- |
-| [portfolio](https://github.com/DecibillyJoel/portfolio) | My portfolio site. Astro, static, on Cloudflare Workers: [joeofsometrades.com](https://joeofsometrades.com) |
-| [Smiles-Sadistic-Adventure](https://github.com/DecibillyJoel/Smiles-Sadistic-Adventure) | An endless semi-random bullet hell, created in Defold. |
-
-#### Desktop application tools / plugins
-
-| Repo | What it does |
-| --- | --- |
-| [deadbeef-lyricbar](https://github.com/DecibillyJoel/deadbeef-lyricbar) | Synced, scrolling lyrics for the DeaDBeeF player. Fork of `AsVHEn/deadbeef-lyricbar` that fixes various crashes and stalls. |
-
-#### Linux desktop tools
-
-| Repo | What it does |
-| --- | --- |
-| [cachyos-tweaks-and-tools](https://github.com/DecibillyJoel/cachyos-tweaks-and-tools) | Small Linux tools for a CachyOS and KDE Plasma desktop: a runtime power lock, a gamescope launcher, camera preset fixes, and a mute key listener. |
-| [camera-broker](https://github.com/DecibillyJoel/camera-broker) | Shares one AVerMedia C200 camera between several Linux applications at once. |
 
 ---
 
