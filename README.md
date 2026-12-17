@@ -52,8 +52,8 @@ Extras for [Pi](https://github.com/earendil-works/pi), the minimalist extensible
 | [pi-subagents](https://github.com/DecibillyJoel/pi-subagents) | Sub-agents and workflow orchestration for Pi: parallel execution, a live widget, a fleet view, and custom agent definitions. Fork of `tintinweb/pi-subagents` that prompts the user when the agent tries to explicitly select a subagent model and allows interrupting a running command inside a subagent. |
 | [pi-paster](https://github.com/DecibillyJoel/pi-paster) | Turns pasted, dragged, or clipboard images into first-class Pi attachments. Fork of `beowulf11/pi-paster` that fixes an upstream steering-related bug and also allows the extension's paste keybind to paste text. |
 | [superpowers](https://github.com/DecibillyJoel/superpowers) | Agentic skills framework and development methodology. Fork of `obra/superpowers` that corrects false harness and cost claims in the skills: an omitted subagent model inherits the calling session's model rather than the priciest tier, and any model name needs your approval before the agent dispatches it. |
-| [pi-nanogpt](https://github.com/DecibillyJoel/pi-nanogpt) | NanoGPT provider for Pi: catalog-backed models, routing suffixes, service tiers, a stop guard, and an image guard. Also ships two tools: `nanogpt_request` calls any REST route, and `nanogpt_decide` returns one typed answer per named question from a decision model. |
-| [pi-reasoning-replay-fix](https://github.com/DecibillyJoel/pi-reasoning-replay-fix) | Heals replayed reasoning-model tool-call turns, so a resumed session stops returning `400 missing_tool_call_reasoning`. |
+| [pi-openrouter](https://github.com/DecibillyJoel/pi-openrouter) | OpenRouter provider wrapper for Pi: per-model routing suffixes, service tiers, provider pins, presets, the `/openrouter` menu, and the `openrouter_request` tool. |
+| [pi-model-fixes](https://github.com/DecibillyJoel/pi-model-fixes) | Provider-agnostic Pi fixes for every model: a stop guard, an image guard, and a reasoning-replay fix for `400 missing_tool_call_reasoning`. |
 | [pi-elevated-pkexec](https://github.com/DecibillyJoel/pi-elevated-pkexec) | Runs one bash script as root through `pkexec`, after an in-terminal approval window shows the reason and the syntax-highlighted script. You can accept, edit the script, ask for a change, or deny. It refuses to run in a session with no window. |
 | [pi-ste](https://github.com/DecibillyJoel/pi-ste) | ASD-STE100 Simplified Technical English for Pi: the `asd-ste100` skill plus a `ste_lint` tool that checks nine rules and reports each violation with a line and column. |
 
@@ -66,9 +66,11 @@ Extras for [Pi](https://github.com/earendil-works/pi), the minimalist extensible
 
 ---
 
-**Archived.** These repos are read-only and I no longer maintain them: Cider
-plugin set (audio device switching, QOL changes, a Mojave compatibility patch,
-and a Windows updater), `discord.io` (improvements to a Discord bot library), 
+**Archived.** These repos are read-only and I no longer maintain them:
+`pi-nanogpt` (NanoGPT provider for Pi, now that NanoGPT stops serving New York
+on 1 January 2027), `pi-reasoning-replay-fix` (merged into `pi-model-fixes`),
+Cider plugin set (audio device switching, QOL changes, a Mojave compatibility
+patch, and a Windows updater), `discord.io` (improvements to a Discord bot library), 
 `Mari0-Community-Edition` (migrated joystick input system from an older LOVE2D 
 edition to a newer one), `SlipperyShotgun` (assisted another Lethal Company mod 
 developer with their mod), and various other old outdated projects.
