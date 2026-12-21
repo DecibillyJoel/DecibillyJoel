@@ -27,12 +27,6 @@ their experience and focus on fun gameplay choices and mastering mechanics.
 | --- | --- |
 | [fork-ops](https://github.com/DecibillyJoel/fork-ops) | A reusable GitHub Actions workflow that merges the newest upstream release into a fork, raises the version to `<version>-fork.<n>`, runs the build and tests, and publishes a fork release with assets. |
 
-#### 3D tools
-
-| Repo | What it does |
-| --- | --- |
-| [blender_mcp](https://github.com/DecibillyJoel/blender_mcp) | Fork of the Blender Lab MCP server that adds asset libraries (Poly Haven, Sketchfab, Poly Pizza), scene export, and headless pipeline tasks for decimation, UV unwrap, rigging, LOD chains, and mesh editing. |
-
 #### Lethal Company mods
 
 | Repo | What it does |
