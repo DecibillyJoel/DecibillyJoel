@@ -13,7 +13,6 @@ their experience and focus on fun gameplay choices and mastering mechanics.
 | --- | --- |
 | [portfolio](https://github.com/DecibillyJoel/portfolio) | My portfolio site. Astro, static, on Cloudflare Workers: [joeofsometrades.com](https://joeofsometrades.com) |
 | [Smiles-Sadistic-Adventure](https://github.com/DecibillyJoel/Smiles-Sadistic-Adventure) | An endless semi-random bullet hell, created in Defold. |
-| [WorkshopEngine](https://github.com/DecibillyJoel/WorkshopEngine) | A C++ game runtime for moddable, user-scripted networked games: a deterministic rollback core, the FlowScript rule language, bgfx rendering, and Jolt physics. |
 
 #### Linux desktop tools
 
