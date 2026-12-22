@@ -26,6 +26,7 @@ their experience and focus on fun gameplay choices and mastering mechanics.
 | Repo | What it does |
 | --- | --- |
 | [fork-ops](https://github.com/DecibillyJoel/fork-ops) | A reusable GitHub Actions workflow that merges the newest upstream release into a fork, raises the version to `<version>-fork.<n>`, runs the build and tests, and publishes a fork release with assets. |
+| [repo-ops](https://github.com/DecibillyJoel/repo-ops) | Shared release scripts and workflow templates for my repositories: version and tag updates, release builds, and config checks. |
 
 #### Lethal Company mods
 
